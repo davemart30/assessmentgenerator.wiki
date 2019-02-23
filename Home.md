@@ -1,1 +1,1 @@
-Welcome to the assessmentgenerator wiki!
+Welcome to the assessmentgenerator wiki! The aim of this code is to generates random assignments and answers for a range of students. Some questions and page elements are static and others random.  Various combinations of variables are used to create what should be a unique assignment for each student. An AnswerSheet is also created for each assignment as a marking guide.
